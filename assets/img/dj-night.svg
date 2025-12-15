@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="title desc">
+  <title id="title">Club Overdose DJ Night</title>
+  <desc id="desc">Stylized DJ silhouette in front of neon waveform lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050510" />
+      <stop offset="1" stop-color="#151535" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2fbf" />
+      <stop offset="1" stop-color="#29f3ff" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg)" />
+  <path d="M10 130 Q 40 80 70 120 T 130 120 T 190 90 T 250 120 T 310 100" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" />
+  <circle cx="160" cy="110" r="40" fill="none" stroke="#11112a" stroke-width="18" />
+  <circle cx="160" cy="110" r="34" fill="none" stroke="#29f3ff" stroke-width="3" />
+  <rect x="110" y="135" width="100" height="8" rx="4" fill="#ff2fbf" opacity="0.75" />
+</svg>

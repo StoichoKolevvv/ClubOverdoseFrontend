@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Club Overdose | VIP &amp; Контакт</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="logo-lockup">
+            <span class="logo-mark">CO</span>
+            <div class="logo-text">
+                <h1>Club Overdose</h1>
+                <h2 class="tagline">VIP резервации и контакт</h2>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Основна навигация">
+            <ul>
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="events.html">Събития</a></li>
+                <li><a href="gallery.html">Галерия</a></li>
+                <li><a href="contact.html" class="active">VIP &amp; Контакт</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="columns" aria-labelledby="vip-heading">
+            <article>
+                <header>
+                    <h1 id="vip-heading">Заяви VIP маса</h1>
+                    <p>
+                        Попълни формуляра и екипът ни ще потвърди в рамките на минути
+                        по време на работните часове.
+                    </p>
+                </header>
+
+                <form class="vip-form" action="#" method="post">
+                    <fieldset>
+                        <legend>Контактни данни</legend>
+                        <label for="name">Пълно име</label>
+                        <input type="text" id="name" name="name" required />
+
+                        <label for="email">Имейл</label>
+                        <input type="email" id="email" name="email" required />
+
+                        <label for="phone">Телефон (с държавен код)</label>
+                        <input type="tel" id="phone" name="phone" />
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Детайли за посещението</legend>
+                        <label for="date">Предпочитана дата</label>
+                        <input type="date" id="date" name="date" />
+
+                        <label for="size">Брой гости</label>
+                        <input type="number" id="size" name="size" min="2" max="20" />
+
+                        <label for="tier">Tier на обслужване</label>
+                        <select id="tier" name="tier">
+                            <option value="silver">Silver</option>
+                            <option value="gold">Gold</option>
+                            <option value="platinum">Platinum</option>
+                        </select>
+
+                        <label for="notes">Специални желания (алергии, поводи, DJ поздрави)</label>
+                        <textarea id="notes" name="notes" rows="4"></textarea>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Предпочитания</legend>
+                        <label>
+                            <input type="checkbox" name="newsletter" value="yes" />
+                            Искам да получавам рядък newsletter с новини.
+                        </label>
+                        <label>
+                            <input type="checkbox" name="sms" value="yes" />
+                            Изпращайте SMS за последни свободни маси.
+                        </label>
+                    </fieldset>
+
+                    <button type="submit" class="primary-cta">Изпрати заявка за резервация &rarr;</button>
+                </form>
+            </article>
+
+            <aside aria-label="Контакт детайли" class="contact-aside">
+                <h2>Директен контакт</h2>
+                <p><strong>Имейл:</strong> <a href="mailto:host@cluboverdose.example">host@cluboverdose.example</a></p>
+                <p><strong>Телефон:</strong> +49 &middot; 170 &middot; 000 000</p>
+                <p><strong>Адрес:</strong> Neon Alley 7, 10117 Berlin</p>
+
+                <h3>Работно време</h3>
+                <ul class="unordered opening-hours">
+                    <li>Четвъртък&middot;Петък: 22:00 &ndash; 04:00</li>
+                    <li>Събота: 22:00 &ndash; 05:00</li>
+                    <li>Неделни сесии: 23:00 &ndash; 03:00</li>
+                </ul>
+
+                <p>
+                    Навигирай чрез
+                    <a href="https://maps.google.com" class="external" target="_blank" rel="noopener noreferrer">Google Maps &rarr;</a>
+                </p>
+            </aside>
+        </section>
+
+        <p class="back-to-top-wrapper"><a href="#top" class="back-to-top">Обратно в началото &middot; &uarr;</a></p>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Club Overdose &middot; VIP изживявания, курирани индивидуално.</p>
+    </footer>
+</body>
+</html>

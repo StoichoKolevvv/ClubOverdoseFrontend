@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-labelledby="title desc">
+  <title id="title">Rooftop Skyline</title>
+  <desc id="desc">Stylized rooftop skyline with neon horizon.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101040" />
+      <stop offset="1" stop-color="#050510" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#sky)" />
+  <rect x="0" y="130" width="320" height="70" fill="#050510" />
+  <rect x="40" y="110" width="40" height="40" fill="#08081a" />
+  <rect x="100" y="90" width="50" height="60" fill="#08081a" />
+  <rect x="170" y="100" width="60" height="50" fill="#08081a" />
+  <rect x="245" y="115" width="35" height="35" fill="#08081a" />
+  <rect x="0" y="125" width="320" height="3" fill="#29f3ff" />
+</svg>
